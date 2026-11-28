@@ -1,0 +1,30 @@
+{
+  "source": "https://music.youtube.com/watch?v=PUok1Tkvngo",
+  "title": "Macarena (Slowed + Reverb) | WAR THUNDER TEASERS EDIT INTO PERFECT DESSERT STORM",
+  "bpm": 75.3,
+  "period": 0.7968127490039842,
+  "source_start": 0.5375,
+  "beat_score": 0.5316203722898639,
+  "candidates": [
+    {
+      "bpm": 75.3,
+      "score": 0.5316
+    },
+    {
+      "bpm": 75.25,
+      "score": 0.5029
+    },
+    {
+      "bpm": 75.35,
+      "score": 0.4528
+    },
+    {
+      "bpm": 150.6,
+      "score": 0.3591
+    },
+    {
+      "bpm": 75.2,
+      "score": 0.3548
+    }
+  ]
+}
