@@ -12,7 +12,7 @@
   },
   "visuals": "AtlasAAC proje arşivi ve uygulama ekranları. Raphael ekranlarında örnek kayıtlar kullanıldı.",
   "transitions": "1.1 saniyelik yumuşak çözünmeler. Uygulama rehberinin geçişleri yeni müziğin ritmine hizalı.",
-  "anniversary": "Kronolojik görseller korunarak yalnızca müzik kullanıldı; anlatım yok.",
+  "anniversary": "Özgün 3:22’lik ekip filmi geri alındı; görüntü ve ses dosyası değiştirilmedi.",
   "atlasac_mobile": {
     "visuals": "Yerel AtlasAC ve AtlasAC Mobil proje arşivi; örnek dosyalar ve gerçek uygulama ekranları.",
     "source_docs": [
@@ -57,5 +57,14 @@
       }
     },
     "pronunciation": "Atlas AğCe"
+  },
+  "anniversary_source": {
+    "file": "assets/anniversary/atlas-aac-3-ay-final.mp4",
+    "duration": 202,
+    "music": {
+      "title": "Seven Nation Army can't stop Turkish Empire",
+      "uploader": "The Patriotic",
+      "url": "https://music.youtube.com/watch?v=GE7djunYvxE"
+    }
   }
 }
