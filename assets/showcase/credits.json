@@ -19,7 +19,42 @@
       "Atlas-AC/README.md",
       "AtlasAC/Atlas-AC-Mobile/README.md"
     ],
-    "mobile_start": 58.540909,
-    "original_tone": true
+    "mobile_start": 57.05,
+    "original_tone": true,
+    "music": {
+      "title": "LA ESPADA",
+      "artist": "Eternal Raijin",
+      "url": "https://music.youtube.com/watch?v=K2yEN7SlArA",
+      "beat_analysis": {
+        "source": "https://music.youtube.com/watch?v=K2yEN7SlArA",
+        "title": "LA ESPADA",
+        "bpm": 81.25,
+        "period": 0.7384615384615417,
+        "source_start": 0.8134615384615418,
+        "beat_score": 0.296508294724782,
+        "candidates": [
+          {
+            "bpm": 81.25,
+            "score": 0.2965
+          },
+          {
+            "bpm": 81.2,
+            "score": 0.2941
+          },
+          {
+            "bpm": 81.3,
+            "score": 0.2909
+          },
+          {
+            "bpm": 81.15,
+            "score": 0.2895
+          },
+          {
+            "bpm": 81.35,
+            "score": 0.2715
+          }
+        ]
+      }
+    }
   }
 }
