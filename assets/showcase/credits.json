@@ -1,10 +1,15 @@
 {
-  "narration": "Türkçe sentetik anlatım · tr-TR-AhmetNeural",
+  "narration": {
+    "products": "Tera · ElevenLabs Eleven v4 · Türkçe",
+    "anniversary": null,
+    "pitch_or_tempo_modification": false
+  },
   "music": {
-    "url": "https://music.youtube.com/watch?v=PUok1Tkvngo",
-    "title": "Macarena (Slowed + Reverb) | WAR THUNDER TEASERS EDIT INTO PERFECT DESSERT STORM",
-    "uploader": "SLOVAKIA ENTITI"
+    "url": "https://music.youtube.com/watch?v=nL-SCfRzQHw",
+    "title": "Around The World (La La La La La) - Nightcore",
+    "uploader": "neko - Topic"
   },
   "visuals": "AtlasAAC proje arşivi ve uygulama ekranları. Raphael ekranlarında örnek kayıtlar kullanıldı.",
-  "transitions": "1.1 saniyelik yumuşak çözünme; orta noktalar 75.3 BPM vuruş ızgarasına hizalı."
+  "transitions": "1.1 saniyelik yumuşak çözünmeler. Uygulama rehberinin geçişleri yeni müziğin ritmine hizalı.",
+  "anniversary": "Kronolojik görseller korunarak yalnızca müzik kullanıldı; anlatım yok."
 }
