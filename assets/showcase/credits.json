@@ -2,7 +2,8 @@
   "narration": {
     "products": "Tera · ElevenLabs Eleven v4 · Türkçe",
     "anniversary": null,
-    "pitch_or_tempo_modification": false
+    "pitch_or_tempo_modification": false,
+    "atlasac_mobile": "Tera · ElevenLabs Eleven v4 · Türkçe"
   },
   "music": {
     "url": "https://music.youtube.com/watch?v=nL-SCfRzQHw",
@@ -11,5 +12,14 @@
   },
   "visuals": "AtlasAAC proje arşivi ve uygulama ekranları. Raphael ekranlarında örnek kayıtlar kullanıldı.",
   "transitions": "1.1 saniyelik yumuşak çözünmeler. Uygulama rehberinin geçişleri yeni müziğin ritmine hizalı.",
-  "anniversary": "Kronolojik görseller korunarak yalnızca müzik kullanıldı; anlatım yok."
+  "anniversary": "Kronolojik görseller korunarak yalnızca müzik kullanıldı; anlatım yok.",
+  "atlasac_mobile": {
+    "visuals": "Yerel AtlasAC ve AtlasAC Mobil proje arşivi; örnek dosyalar ve gerçek uygulama ekranları.",
+    "source_docs": [
+      "Atlas-AC/README.md",
+      "AtlasAC/Atlas-AC-Mobile/README.md"
+    ],
+    "mobile_start": 58.540909,
+    "original_tone": true
+  }
 }
