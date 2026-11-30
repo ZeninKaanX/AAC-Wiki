@@ -1,3 +1,9 @@
 User-agent: *
-Allow: /
+Allow: /atlas/
+Disallow: /mulakat/
+Disallow: /rehber/
+Disallow: /yonetim-f17b2bc275efb04efbbeb527bf25a6bc/
+Disallow: /downloads/
+Disallow: /site-destek/
+Disallow: /tests/
 Sitemap: https://astralissaga.xyz/sitemap.xml
